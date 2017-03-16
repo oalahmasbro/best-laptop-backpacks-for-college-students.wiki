@@ -20,4 +20,4 @@ Now that you are offered with multiple choices, you can freely choose which one 
 <img src="http://1.bp.blogspot.com/-O2Q9_nAvmo8/U_TrcZsdlQI/AAAAAAAAAK0/t0KOMd5sc2g/s1600/Orange%2Band%2Bblue1.jpg" />
 
 
-
+Read also: <a href="https://github.com/oalahmasbro/best-laptop-backpacks-for-college-students/blob/master/README.md">laptop bags for school</a>
