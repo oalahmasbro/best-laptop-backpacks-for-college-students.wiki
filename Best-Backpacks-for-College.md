@@ -1,4 +1,3 @@
-# best-laptop-backpacks-for-college-students
 <h2>Top quality and Best Backpacks for College Students on a Budget</h2>
 
 
