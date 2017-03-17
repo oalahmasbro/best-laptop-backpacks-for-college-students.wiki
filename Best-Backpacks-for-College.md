@@ -1,4 +1,5 @@
-<h2>Top quality and Best Backpacks for College Students on a Budget</h2>
+# Top quality and Best Backpacks for College Students on a Budget
+<h2>4 Top College Backpacks</h2>
 
 
 The truth is students are required to bring a lot of stuff with them especially books and laptops. Sometimes, when they do not have good quality backpacks, they will end up changing bags every few months. So, the best laptop bags for college students are necessary. In this case, it cannot be just stylish bags. Instead, the bag has to fulfill standard qualifications of durable and reliable bag for various uses. At least, it has to be made from high quality materials. As you can see from  Below are <a href="http://rajalaptop.com/backpacks-for-college/">some of recommended the best college backpacks recommended by RajaLaptop</a> you can choose. 
