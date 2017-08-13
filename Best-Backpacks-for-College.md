@@ -16,7 +16,7 @@ This is one of the most popular bags sold on Amazon. Of course, there are good r
 **SwissGear Travel Backpack with ScanSmart**
 SwissGear has been known for manufacturing high quality bags. This time, it offers bag with ScanSmart. This so called durable travel pack has various uses. It can be used for international travel and also for walking across the school or campus. This item comes with accessory pocket, sunglasses holder, mobile phone pocket, organizer pocket, side water bottle pocket and also the padded laptop sleeve targeted for holding the up to 15 inch laptop. 
 
-Now that you are offered with multiple choices, you can freely choose which one among the best backpacks for college students that are suitable to your style preference and need. 
+Now that you are offered with multiple choices, you can freely choose which one among the best college backpacks that are suitable to your style preference and need. 
 <img src="http://1.bp.blogspot.com/-O2Q9_nAvmo8/U_TrcZsdlQI/AAAAAAAAAK0/t0KOMd5sc2g/s1600/Orange%2Band%2Bblue1.jpg" />
 
 
