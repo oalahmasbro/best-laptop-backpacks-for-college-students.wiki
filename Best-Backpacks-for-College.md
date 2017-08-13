@@ -1,4 +1,4 @@
-# Top quality and Best Backpack for College Students on a Budget
+# Top quality and Best Backpack for College
 <h2>4 Top College Backpacks</h2>
 
 
