@@ -1,6 +1,4 @@
 # Top quality and Best Backpack for College
-<h2>4 Top College Backpacks</h2>
-
 
 The truth is students are required to bring a lot of stuff with them especially books and laptops. Sometimes, when they do not have good quality bags, they will end up changing bags every few months. So, quality laptop backpacks are necessary. In this case, it cannot be just stylish bags. Instead, the bag has to fulfill standard qualifications of durable and reliable bag for various uses. At least, it has to be made from high quality materials. As you can see from  Below are <a href="http://rajalaptop.com/backpacks-for-college/">some of recommended the best college backpacks recommended by RajaLaptop</a> you can choose. 
 
@@ -18,6 +16,3 @@ SwissGear has been known for manufacturing high quality bags. This time, it offe
 
 Now that you are offered with multiple choices, you can freely choose which one among the best college backpacks that are suitable to your style preference and need. 
 <img src="http://1.bp.blogspot.com/-O2Q9_nAvmo8/U_TrcZsdlQI/AAAAAAAAAK0/t0KOMd5sc2g/s1600/Orange%2Band%2Bblue1.jpg" />
-
-
-<a href="https://github.com/oalahmasbro/best-laptop-backpacks-for-college-students/blob/master/README.md">Read More</a>
